@@ -1,0 +1,150 @@
+﻿title: Start
+tags:
+---
+<<declare $FindCore = "unassigned">>
+<<declare $FindLens = "unassigned">>
+Where am I?
+One moment I was on my ship, the next I was here.
+I should look around.
+===
+
+// ---------------------------------------------------------------------------------------- //
+//                                      Start                                               //
+// ---------------------------------------------------------------------------------------- //
+title: brokenShip
+tags:
+---
+I don't think my ship will sail again.
+===
+
+title: lookAround
+tags:
+---
+What is this place?
+Maybe I can find some people around here that can help me.
+===
+
+title: OnHill
+tags:
+---
+I hope i can find some help here.
+I could use some hot cocoa.
+Or an way out of here.
+===
+
+title: BeforeBigMachine
+tags:
+---
+It looks like the machines from earlier but bigger.
+Maybe i can open the door again if I can turh it off.
+The ship seems to seen the light and is comming this way.
+===
+
+title: AfterBigMachine
+tags:
+---
+NICE, the door is open.
+The ship is here, lets get out of here.
+===
+
+// ---------------------------------------------------------------------------------------- //
+//                                      Basic Machine                                         //
+// ---------------------------------------------------------------------------------------- //
+title: BasicMachineQuest
+tags:
+---
+<<if $FindCore == "unassigned">>
+    What is this?
+    Does it have to do with the door over there?
+    There is a slot in the middle, maybe something fits in there?
+    <<set $FindCore = "assigned">>
+<<elseif $FindCore == "assigned">>
+    I should look around for something that fits in the slot.
+<<endif>>
+===
+
+title: BasicMachinePlaceCore
+tags:
+---
+It seems to fit.
+<<set $FindCore = "unassigned">>
+===
+
+title: BasicMachineActive
+tags:
+---
+It looks like its doing something.
+I should keep looking around.
+===
+
+
+title: CorePickup
+tags:
+---
+"You've picked up some sort of anomaly."
+<<if $FindLens == "assigned">>
+    Maybe this will fit the cube from before.
+<<endif>>
+===
+
+// ---------------------------------------------------------------------------------------- //
+//                                      Beam Machine                                         //
+// ---------------------------------------------------------------------------------------- //
+title: BeamMachineQuest
+tags:
+---
+<<if $FindLens == "unassigned">>
+    It looks like the machine from before.
+    But something else is missing.
+    I'll look around for something that fits.
+    <<set $FindLens = "assigned">>
+<<elseif $FindLens == "assigned">>
+    I should look around more for something that fits.
+<<endif>>
+===
+
+title: BeamMachinePlaceCore
+tags:
+---
+Hmm, it looks like it fits.
+<<set $FindLens = "unassigned">>
+===
+
+title: BeamMachineActive
+tags:
+---
+It seems to do something.
+===
+
+
+title: LensPickup
+tags:
+---
+"You've picked up a ring."
+===
+
+// ---------------------------------------------------------------------------------------- //
+//                                      Door                                                //
+// ---------------------------------------------------------------------------------------- //
+title: OpenDoor
+tags:
+---
+There should be some way to open.
+===
+title: Doorclose
+tags:
+---
+Oh no, the door closed.
+How am I going to get out of here?
+I guess I have to find a way to open it again.
+===
+
+// ---------------------------------------------------------------------------------------- //
+//                                      Puzzle                                              //
+// ---------------------------------------------------------------------------------------- //
+title: noPowerSuplied
+tags:
+---
+It seems to not be powered.
+Maybe I can find a way to power it.
+===
